@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gbe Body: The Nigerian Survival & Security Guide</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="An interactive survival guide and scenario simulator designed to equip Nigerians with practical knowledge, situational awareness, and legal boundaries for self-defense.">
+  <meta name="keywords" content="Nigeria security, self-defense Nigeria, One-Chance bus, highway kidnapping, pepper spray legality Nigeria, Gbe Body survival guide">
+  <meta name="author" content="Gbe Body Project">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="app-sidebar" id="app-sidebar">
+      <a href="#" class="brand" data-section="dashboard">
+        <span class="brand-icon">🛡️</span>
+        <h1>Gbe Body</h1>
+      </a>
+      
+      <ul class="nav-menu">
+        <li>
+          <a href="#" class="nav-link active" data-section="dashboard" id="nav-dashboard">
+            <span class="nav-link-icon">📊</span>
+            <span class="nav-text">Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav-link" data-section="reader" id="nav-reader">
+            <span class="nav-link-icon">📖</span>
+            <span class="nav-text">Read Book</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav-link" data-section="simulator" id="nav-simulator">
+            <span class="nav-link-icon">🎮</span>
+            <span class="nav-text">Interactive Simulator</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav-link" data-section="weapons" id="nav-weapons">
+            <span class="nav-link-icon">🏏</span>
+            <span class="nav-text">Weapon Analyzer</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav-link" data-section="checklists" id="nav-checklists">
+            <span class="nav-link-icon">📋</span>
+            <span class="nav-text">Safety Checklists</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav-link" data-section="directory" id="nav-directory">
+            <span class="nav-link-icon">📡</span>
+            <span class="nav-text">Emergency Lines</span>
+          </a>
+        </li>
+      </ul>
+      
+      <div class="sidebar-footer">
+        <p>© 2026 Gbe Body Project</p>
+        <p>Built with <span style="color: var(--color-danger)">❤️</span> for Nigeria</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Frame -->
+    <main class="app-main" id="app-main">
+      
+      <!-- Section 1: Dashboard Home -->
+      <section class="app-section active" id="dashboard">
+        <div class="section-header">
+          <span class="badge">Stay Alert, Stay Alive</span>
+          <h2>The "Gbe Body" Hub</h2>
+          <p>Welcome to your tactical command center. Use the navigation links to study chapters, analyze weapon ratings, rehearse interactive scenario simulations, or find direct police lines.</p>
+        </div>
+        
+        <div class="dashboard-grid">
+          <!-- Hero Banner -->
+          <div class="dashboard-hero">
+            <div class="hero-text">
+              <span class="badge" style="background-color: var(--color-warning);">Tactical Readiness</span>
+              <h3>Do you have the Gbe Body mindset?</h3>
+              <p>In Nigeria, self-defense isn't just about physical fight; it is 90% awareness, 10% tactical action. Learn to spot One-Chance setups, highway ambushes, and digital fraud schemes before they target you.</p>
+              <button class="btn btn-primary" onclick="document.getElementById('nav-reader').click();">Start Reading 📖</button>
+              <a href="Gbe_Body_Printable_Book.html" target="_blank" class="btn" style="background-color: var(--bg-tertiary); color: var(--text-primary); border: 1px solid var(--border-glass); margin-left: 0.75rem; text-decoration: none;">Print PDF Book 📄</a>
+            </div>
+            <div class="hero-img">🛡️</div>
+          </div>
+          
+          <!-- Features / Quick Cards -->
+          <div class="features-grid">
+            <div class="feature-card" onclick="document.getElementById('nav-simulator').click();">
+              <div class="feat-icon" style="color: var(--color-warning)">🎮</div>
+              <h4>Interactive Simulator</h4>
+              <p>Rehearse scenarios like expressway ambushes or home invasions and test your reactions under virtual duress.</p>
+            </div>
+            
+            <div class="feature-card" onclick="document.getElementById('nav-weapons').click();">
+              <div class="feat-icon" style="color: var(--color-primary)">🏏</div>
+              <h4>Weapon Specs</h4>
+              <p>Compare pepper spray, bat, stun gun, and machete in the context of tactical efficiency and the Nigerian Criminal Code (Section 403B).</p>
+            </div>
+            
+            <div class="feature-card" onclick="document.getElementById('nav-checklists').click();">
+              <div class="feat-icon" style="color: var(--color-secondary)">📋</div>
+              <h4>Survival Checklists</h4>
+              <p>Keep track of essential safety protocols before embarking on road travel or locking up your residence for the night.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Interactive Book Reader -->
+      <section class="app-section" id="reader">
+        <div class="section-header" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+          <div>
+            <h2>Gbe Body: Digital Book</h2>
+            <p>Browse through the complete written chapters of Gbe Body. Select a chapter on the left to read.</p>
+          </div>
+          <a href="Gbe_Body_Printable_Book.html" target="_blank" class="btn btn-primary" style="background-color: var(--color-secondary); box-shadow: 0 4px 14px var(--color-secondary-glow); text-decoration: none;">Save/Print PDF Book 📄</a>
+        </div>
+        
+        <div class="reader-layout">
+          <!-- Chapters navigation -->
+          <nav class="chapters-sidebar">
+            <h4>Chapters</h4>
+            <ul class="chapters-ul" id="chapters-list">
+              <!-- Dynamic chapters items injected here -->
+            </ul>
+          </nav>
+          
+          <!-- Reading Viewport -->
+          <article class="reader-viewport" id="reader-content">
+            <!-- Dynamic chapter content injected here -->
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Scenario Simulator -->
+      <section class="app-section" id="simulator">
+        <div class="section-header">
+          <h2>Interactive Threat Simulator</h2>
+          <p>Rehearse your reactions to common Nigerian security scenarios. Your choices will determine whether you survive ("Gbe Body!") or suffer a critical security failure.</p>
+        </div>
+        
+        <div class="simulator-layout">
+          <div class="simulator-header">
+            <div class="simulator-title">
+              <span class="sim-icon">⚡</span>
+              <h3>Active Scenario Training</h3>
+            </div>
+            <div class="select-wrapper">
+              <select id="scenario-select">
+                <!-- Dynamic scenarios options injected here -->
+              </select>
+            </div>
+          </div>
+          
+          <div id="scenario-box">
+            <!-- Dynamic active scenario injected here -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Weapon Specs / Analyzer -->
+      <section class="app-section" id="weapons">
+        <div class="section-header">
+          <h2>Defensive Weapon Analyzer</h2>
+          <p>Understand what tools you can legally carry in Nigeria and how to deploy them tactically. Avoid carrying illegal weapons that attract arrest under Criminal Code Section 403B.</p>
+        </div>
+        
+        <div class="weapons-layout">
+          <!-- Weapons Sidebar -->
+          <div class="weapons-sidebar" id="weapons-grid">
+            <!-- Dynamic weapon cards injected here -->
+          </div>
+          
+          <!-- Details Panel -->
+          <div class="weapon-details-panel" id="weapon-details">
+            <!-- Dynamic weapon specifications injected here -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Checklists Tracker -->
+      <section class="app-section" id="checklists">
+        <div class="section-header">
+          <h2>Survival Checklists Tracker</h2>
+          <p>Keep yourself accountable. Track your readiness protocols for inter-state highway travel, commercial transit boarding, or nightly house lockups.</p>
+        </div>
+        
+        <div class="checklists-grid">
+          <!-- Travel Checklist -->
+          <div class="checklist-column">
+            <div class="chk-header">
+              <h3>🚗 Highway Travel</h3>
+              <div class="progress-container">
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" id="travel-progress"></div>
+                </div>
+                <span class="progress-text" id="travel-progress-text">0% Completed</span>
+              </div>
+            </div>
+            <ul class="checklist-items-ul" id="travel-checklist-items">
+              <!-- Dynamic checklist items -->
+            </ul>
+          </div>
+          
+          <!-- Transit Checklist -->
+          <div class="checklist-column">
+            <div class="chk-header">
+              <h3>🚌 Public Transit</h3>
+              <div class="progress-container">
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" id="transit-progress"></div>
+                </div>
+                <span class="progress-text" id="transit-progress-text">0% Completed</span>
+              </div>
+            </div>
+            <ul class="checklist-items-ul" id="transit-checklist-items">
+              <!-- Dynamic checklist items -->
+            </ul>
+          </div>
+          
+          <!-- Home Lockup -->
+          <div class="checklist-column">
+            <div class="chk-header">
+              <h3>🏠 Resident Sweep</h3>
+              <div class="progress-container">
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" id="lockup-progress"></div>
+                </div>
+                <span class="progress-text" id="lockup-progress-text">0% Completed</span>
+              </div>
+            </div>
+            <ul class="checklist-items-ul" id="lockup-checklist-items">
+              <!-- Dynamic checklist items -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Emergency Directory -->
+      <section class="app-section" id="directory">
+        <div class="section-header">
+          <h2>State Police Control Rooms</h2>
+          <p>Find the direct emergency lines for Nigerian State Command control rooms. Tap a number to dial or click Copy to copy details to your clipboard.</p>
+        </div>
+        
+        <div class="directory-layout">
+          <div class="search-bar-container">
+            <input type="text" class="search-input" id="directory-search" placeholder="Type a state name to search... (e.g. Lagos, Abuja, Rivers)">
+          </div>
+          
+          <div class="directory-grid" id="directory-list">
+            <!-- Dynamic directory cards injected here -->
+          </div>
+        </div>
+      </section>
+      
+    </main>
+  </div>
+
+  <!-- JavaScript Scripts -->
+  <script src="js/app.js"></script>
+</body>
+</html>
